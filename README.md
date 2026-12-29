@@ -15,6 +15,10 @@ python -B -X utf8 experiments/replay.py --list
 python -B -X utf8 experiments/replay.py --jobs 2
 ```
 
+## 许可明确的论文图表
+
+[六篇论文的 21 份图表与逐件著录](licensed/README.md)保留原刊图号，标注作者和 DOI。原图依各自的 CC BY 4.0 许可提供。保留原图的署名和许可，并不授予使用本书整部汇编的额外权限。
+
 ## 书稿沿革
 
 | 作者版本 | 页数 | 内容变化 |

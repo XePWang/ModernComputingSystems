@@ -15,11 +15,11 @@ Proceedings of the Royal Society A 476, 20200110 · [论文原文](https://icl.u
 
 | 文件路径 | 论文图表号 | 在书中的处理 |
 |---|---|---|
-| `figures/ch02_numerics/original/lu.pdf` | 图 1 | 裁取 LU 分解示意图。 |
-| `figures/ch02_numerics/original/kernel.pdf` | 图 3 | 裁取两个性能图面板并保留图例。 |
-| `figures/ch02_numerics/original/kernel-legends.pdf` | 图 3 局部 | 另裁取两组图例，按原顺序并置放大。 |
-| `figures/ch02_numerics/original/gmres.pdf` | 图 7 | 裁取收敛曲线并保留图例。 |
-| `figures/ch02_numerics/original/scaling.pdf` | 图 8 | 裁取缩放实验的全部面板。 |
+| [`figures/ch02_numerics/original/lu.pdf`](figures/ch02_numerics/original/lu.pdf) | 图 1 | 裁取 LU 分解示意图。 |
+| [`figures/ch02_numerics/original/kernel.pdf`](figures/ch02_numerics/original/kernel.pdf) | 图 3 | 裁取两个性能图面板并保留图例。 |
+| [`figures/ch02_numerics/original/kernel-legends.pdf`](figures/ch02_numerics/original/kernel-legends.pdf) | 图 3 局部 | 另裁取两组图例，按原顺序并置放大。 |
+| [`figures/ch02_numerics/original/gmres.pdf`](figures/ch02_numerics/original/gmres.pdf) | 图 7 | 裁取收敛曲线并保留图例。 |
+| [`figures/ch02_numerics/original/scaling.pdf`](figures/ch02_numerics/original/scaling.pdf) | 图 8 | 裁取缩放实验的全部面板。 |
 
 ## 第 02 章 · Misun Min 等（2025）
 
@@ -30,7 +30,7 @@ Frontiers in High Performance Computing 2, 1303358 · [论文原文](https://www
 
 | 文件路径 | 论文图表号 | 在书中的处理 |
 |---|---|---|
-| `figures/ch02_numerics/original/nek-device.pdf` | 图 2 | 裁取两种时间推进设置下的单设备性能图，保留坐标轴与图例。 |
+| [`figures/ch02_numerics/original/nek-device.pdf`](figures/ch02_numerics/original/nek-device.pdf) | 图 2 | 裁取两种时间推进设置下的单设备性能图，保留坐标轴与图例。 |
 
 ## 第 02 章 · Yida Li 等（2026）
 
@@ -41,8 +41,8 @@ Proceedings of PPoPP 2026 · [论文原文](https://www.ssslab.cn/assets/papers/
 
 | 文件路径 | 论文图表号 | 在书中的处理 |
 |---|---|---|
-| `figures/ch02_numerics/original/sparse-dag.pdf` | 图 4 | 裁取任务图及批处理示例，保留图例。 |
-| `figures/ch02_numerics/original/sparse-pipeline.pdf` | 图 5 | 裁取聚合与批处理流程图。 |
+| [`figures/ch02_numerics/original/sparse-dag.pdf`](figures/ch02_numerics/original/sparse-dag.pdf) | 图 4 | 裁取任务图及批处理示例，保留图例。 |
+| [`figures/ch02_numerics/original/sparse-pipeline.pdf`](figures/ch02_numerics/original/sparse-pipeline.pdf) | 图 5 | 裁取聚合与批处理流程图。 |
 
 ## 第 04 章 · Huaicheng Li 等（2023）
 
@@ -53,10 +53,10 @@ Proceedings of ASPLOS 2023, 574–587 · [论文原文](https://www.microsoft.co
 
 | 文件路径 | 论文图表号 | 在书中的处理 |
 |---|---|---|
-| `figures/ch04_memory/original/cxl-pond-fig03.pdf` | 图 3 | 裁取内存池规模曲线，在正文中与图 21 并置。 |
-| `figures/ch04_memory/original/cxl-pond-fig09.pdf` | 图 9 | 裁取内存池管理示例，保留事件顺序。 |
-| `figures/ch04_memory/original/cxl-pond-fig16.pdf` | 图 16 | 裁取不同分配方案下的性能曲线。 |
-| `figures/ch04_memory/original/cxl-pond-fig21.pdf` | 图 21 | 裁取内存节省曲线，在正文中与图 3 并置。 |
+| [`figures/ch04_memory/original/cxl-pond-fig03.pdf`](figures/ch04_memory/original/cxl-pond-fig03.pdf) | 图 3 | 裁取内存池规模曲线，在正文中与图 21 并置。 |
+| [`figures/ch04_memory/original/cxl-pond-fig09.pdf`](figures/ch04_memory/original/cxl-pond-fig09.pdf) | 图 9 | 裁取内存池管理示例，保留事件顺序。 |
+| [`figures/ch04_memory/original/cxl-pond-fig16.pdf`](figures/ch04_memory/original/cxl-pond-fig16.pdf) | 图 16 | 裁取不同分配方案下的性能曲线。 |
+| [`figures/ch04_memory/original/cxl-pond-fig21.pdf`](figures/ch04_memory/original/cxl-pond-fig21.pdf) | 图 21 | 裁取内存节省曲线，在正文中与图 3 并置。 |
 
 ## 第 12 章 · Peter Thoman 等（2018）
 
@@ -69,8 +69,8 @@ The Journal of Supercomputing 74, 1422–1434 · [论文原文](https://pureadmi
 
 | 文件路径 | 论文图表号 | 在书中的处理 |
 |---|---|---|
-| `figures/ch12_runtimes/original/tax-1.pdf` | 图 1 | 裁取作者构建的任务并行 API 分类图。 |
-| `figures/ch12_runtimes/original/tax-2.pdf` | 图 2 | 裁取作者构建的多任务运行时分类图。 |
+| [`figures/ch12_runtimes/original/tax-1.pdf`](figures/ch12_runtimes/original/tax-1.pdf) | 图 1 | 裁取作者构建的任务并行 API 分类图。 |
+| [`figures/ch12_runtimes/original/tax-2.pdf`](figures/ch12_runtimes/original/tax-2.pdf) | 图 2 | 裁取作者构建的多任务运行时分类图。 |
 
 ## 第 19 章 · Shaoqing Zhang 等（2020）
 
@@ -81,10 +81,10 @@ Geoscientific Model Development 13, 4809–4829 · [论文原文](https://gmd.co
 
 | 文件路径 | 论文图表号 | 在书中的处理 |
 |---|---|---|
-| `figures/ch19_portability/original/sunway.pdf` | 图 1 | 裁取 SW26010 处理器结构示意图。 |
-| `figures/ch19_portability/original/hotspots.pdf` | 图 4 | 裁取 CAM5 运行时间分布图，调整上边界以保留回边。 |
-| `figures/ch19_portability/original/flags.pdf` | 表 4 | 裁取不同编译选项的测试结果，保留英文表题。 |
-| `figures/ch19_portability/original/vertical.pdf` | 图 8 | 裁取垂直方向循环并行化示意图。 |
-| `figures/ch19_portability/original/climate-scale.pdf` | 图 9 | 裁取三组可扩展性实验面板。 |
-| `figures/ch19_portability/original/climate-quality.pdf` | 图 10 | 裁取海表温度差异时间序列。 |
-| `figures/ch19_portability/original/climate-time.pdf` | 表 9 | 裁取并行优化前后的耗时与加速结果，保留英文表题。 |
+| [`figures/ch19_portability/original/sunway.pdf`](figures/ch19_portability/original/sunway.pdf) | 图 1 | 裁取 SW26010 处理器结构示意图。 |
+| [`figures/ch19_portability/original/hotspots.pdf`](figures/ch19_portability/original/hotspots.pdf) | 图 4 | 裁取 CAM5 运行时间分布图，调整上边界以保留回边。 |
+| [`figures/ch19_portability/original/flags.pdf`](figures/ch19_portability/original/flags.pdf) | 表 4 | 裁取不同编译选项的测试结果，保留英文表题。 |
+| [`figures/ch19_portability/original/vertical.pdf`](figures/ch19_portability/original/vertical.pdf) | 图 8 | 裁取垂直方向循环并行化示意图。 |
+| [`figures/ch19_portability/original/climate-scale.pdf`](figures/ch19_portability/original/climate-scale.pdf) | 图 9 | 裁取三组可扩展性实验面板。 |
+| [`figures/ch19_portability/original/climate-quality.pdf`](figures/ch19_portability/original/climate-quality.pdf) | 图 10 | 裁取海表温度差异时间序列。 |
+| [`figures/ch19_portability/original/climate-time.pdf`](figures/ch19_portability/original/climate-time.pdf) | 表 9 | 裁取并行优化前后的耗时与加速结果，保留英文表题。 |
