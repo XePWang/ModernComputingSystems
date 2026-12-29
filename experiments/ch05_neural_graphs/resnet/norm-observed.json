@@ -1,0 +1,56 @@
+{
+  "versions": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "pillow": "11.0.0"
+  },
+  "asset_sha256": {
+    "dog.jpg": "f3f87bb8ab3c26c7ecfd3ac60421d7f32b0503d1d6c5baf8bac42ed93d86351a",
+    "resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "geometry": {
+    "output_nchw": [
+      1,
+      64,
+      112,
+      112
+    ],
+    "coordinate_nchw_zero_based": [
+      0,
+      0,
+      56,
+      56
+    ],
+    "channel_sample_count": 12544
+  },
+  "forward_precision": "FP32, CPU, 1 intra-op thread and 1 inter-op thread",
+  "inference": {
+    "gamma": 0.2348727434873581,
+    "beta": 0.23071715235710144,
+    "eps": 1e-05,
+    "running_mean": 0.0027681102510541677,
+    "running_var": 1.0169448852539062,
+    "conv_preactivation": 0.42650914192199707,
+    "bn": 0.32940924167633057,
+    "fold_scale": 0.23290659487247467,
+    "fold_bias": 0.23007243871688843,
+    "point_affine": 0.32940924167633057,
+    "folded_conv": 0.32940852642059326,
+    "max_absolute_error_all_outputs": 2.1457672119140625e-06
+  },
+  "training": {
+    "channel_mean": 0.10420736264581897,
+    "channel_variance_divisor_n": 0.5297336856494157,
+    "bn_at_site_fp32": 0.3347241282463074,
+    "bn_at_site_fp64": 0.334724118753308,
+    "fp32_output_channel_mean": 0.23071715235710144
+  },
+  "pullback_fp64": {
+    "training_output_channel_mean": 0.2307171523571014,
+    "gradient_of_channel_mean_max_abs": 1.300986685814889e-18,
+    "single_output_self_derivative": 0.3226697953309196,
+    "single_output_wrt_input_site_0_0": -9.238108911891487e-05,
+    "single_output_gradient_sum": 8.326672684688674e-17,
+    "single_output_analytic_vs_autograd_max_abs": 2.710505431213761e-20
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "conv": {
+    "sha256": "2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8",
+    "peak_count": {
+      "timestamp": "2023-11-16 18:47:00",
+      "first": 10668,
+      "last": 10686,
+      "requests": 19,
+      "prompt": 33264,
+      "output": 2730,
+      "decode": 2711
+    },
+    "peak_in": {
+      "timestamp": "2023-11-16 18:47:00",
+      "first": 10668,
+      "last": 10686,
+      "requests": 19,
+      "prompt": 33264,
+      "output": 2730,
+      "decode": 2711
+    },
+    "peak_out": {
+      "timestamp": "2023-11-16 18:58:52",
+      "first": 15213,
+      "last": 15225,
+      "requests": 13,
+      "prompt": 13298,
+      "output": 4667,
+      "decode": 4654
+    }
+  },
+  "code": {
+    "sha256": "54e9a6d2a4bd06ba1e060304b900abbc74cbea53de96506e60fe5bb4f2277fb6",
+    "peak_count": {
+      "timestamp": "2023-11-16 18:31:26",
+      "first": 2253,
+      "last": 2319,
+      "requests": 67,
+      "prompt": 119120,
+      "output": 2157,
+      "decode": 2090
+    },
+    "peak_in": {
+      "timestamp": "2023-11-16 18:31:25",
+      "first": 2195,
+      "last": 2252,
+      "requests": 58,
+      "prompt": 132714,
+      "output": 1419,
+      "decode": 1361
+    },
+    "peak_out": {
+      "timestamp": "2023-11-16 18:31:26",
+      "first": 2253,
+      "last": 2319,
+      "requests": 67,
+      "prompt": 119120,
+      "output": 2157,
+      "decode": 2090
+    }
+  }
+}

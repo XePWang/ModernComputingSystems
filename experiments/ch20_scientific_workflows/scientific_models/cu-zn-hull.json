@@ -1,0 +1,54 @@
+{
+  "metal_system": [
+    "Cu",
+    "Zn"
+  ],
+  "input_tables": {
+    "stable": {
+      "object": "gnome_data/stable_materials_summary.csv",
+      "generation": "1733766213874196",
+      "sha256": "c37bffb9dd6c51d38d259a2d340ecf796194729f656d474828512390db1ff0c9"
+    },
+    "external": {
+      "object": "external_data/external_materials_summary.csv",
+      "generation": "1725385572723387",
+      "sha256": "69e196a0b91acecad3e72bef1d2959e8897fb21ef526fa7891ce494ac7499e80"
+    },
+    "mp": {
+      "object": "external_data/mp_snapshot_summary.csv",
+      "generation": "1725385573052977",
+      "sha256": "ef49401c04c05227e1da5397bb0c3e91f71a9469dc192119f0aff42e73a2835f"
+    }
+  },
+  "entries_by_source": {
+    "stable": 3,
+    "external": 6,
+    "mp": 6
+  },
+  "CuZn_MP_against_updated_hull": {
+    "candidate_eV_per_atom": -2.77023017,
+    "hull_eV_per_atom": -2.7782503246531767,
+    "signed_meV_per_atom": 8.020154653176705,
+    "atom_fractions": {
+      "497c19c024": "4/17",
+      "f191786b7f": "13/17"
+    }
+  },
+  "Cu11Zn15_against_updated_hull": {
+    "candidate_eV_per_atom": -2.5694192307692307,
+    "hull_eV_per_atom": -2.5694192307692307,
+    "signed_meV_per_atom": 0.0,
+    "atom_fractions": {
+      "f191786b7f": "1"
+    }
+  },
+  "Cu11Zn15_leave_one_out": {
+    "candidate_eV_per_atom": -2.5694192307692307,
+    "hull_eV_per_atom": -2.5658805727476053,
+    "signed_meV_per_atom": -3.5386580216257086,
+    "atom_fractions": {
+      "497c19c024": "2/19",
+      "edad85ec1f": "17/19"
+    }
+  }
+}

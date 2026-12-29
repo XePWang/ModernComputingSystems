@@ -1,0 +1,307 @@
+{
+  "source_sha256": "b0f1389085ff737b813b58e03950e45060df29e58cf1433b07f9556800edd810",
+  "line_bytes": 32,
+  "capacity_bytes": 32768,
+  "source_macroinstructions": 997301,
+  "memory_operands": {
+    "load": 269417,
+    "straddle_line": 1763,
+    "store": 155244
+  },
+  "line_references": 426424,
+  "cold_lines": 2733,
+  "two_by_two_contingency": {
+    "2way_miss_full_miss": 2733,
+    "2way_hit_full_hit": 419996,
+    "2way_miss_full_hit": 3695
+  },
+  "witnesses": {
+    "2way_miss_full_hit": {
+      "line_address": "0x895dc0",
+      "set": 238,
+      "begin_ref": 115,
+      "end_ref": 642,
+      "begin_pc": "0x3ba764",
+      "end_pc": "0x3ba764",
+      "begin_macro_instruction": 250,
+      "end_macro_instruction": 1491,
+      "distinct_intervening_lines_all": 120,
+      "distinct_intervening_in_set": 2,
+      "set_state_after_reference": [
+        {
+          "reference": 115,
+          "line": "0x895dc0",
+          "hit": false,
+          "resident_lru_to_mru": [
+            "0x895dc0"
+          ]
+        },
+        {
+          "reference": 362,
+          "line": "0x54ddc0",
+          "hit": false,
+          "resident_lru_to_mru": [
+            "0x895dc0",
+            "0x54ddc0"
+          ]
+        },
+        {
+          "reference": 513,
+          "line": "0x225dc0",
+          "hit": false,
+          "resident_lru_to_mru": [
+            "0x54ddc0",
+            "0x225dc0"
+          ]
+        },
+        {
+          "reference": 549,
+          "line": "0x54ddc0",
+          "hit": true,
+          "resident_lru_to_mru": [
+            "0x225dc0",
+            "0x54ddc0"
+          ]
+        },
+        {
+          "reference": 642,
+          "line": "0x895dc0",
+          "hit": false,
+          "resident_lru_to_mru": [
+            "0x54ddc0",
+            "0x895dc0"
+          ]
+        }
+      ],
+      "first_access_to_each_conflicting_line": [
+        {
+          "reference": 362,
+          "source_instruction": 843,
+          "pc": "0x40b9e4",
+          "line_address": "0x54ddc0"
+        },
+        {
+          "reference": 513,
+          "source_instruction": 1194,
+          "pc": "0x41df70",
+          "line_address": "0x225dc0"
+        }
+      ]
+    }
+  },
+  "cumulative_every_10000": [
+    {
+      "references": 10000,
+      "two_miss": 397,
+      "full_miss": 360
+    },
+    {
+      "references": 20000,
+      "two_miss": 539,
+      "full_miss": 416
+    },
+    {
+      "references": 30000,
+      "two_miss": 717,
+      "full_miss": 470
+    },
+    {
+      "references": 40000,
+      "two_miss": 879,
+      "full_miss": 520
+    },
+    {
+      "references": 50000,
+      "two_miss": 1019,
+      "full_miss": 578
+    },
+    {
+      "references": 60000,
+      "two_miss": 1174,
+      "full_miss": 632
+    },
+    {
+      "references": 70000,
+      "two_miss": 1349,
+      "full_miss": 688
+    },
+    {
+      "references": 80000,
+      "two_miss": 1496,
+      "full_miss": 740
+    },
+    {
+      "references": 90000,
+      "two_miss": 1638,
+      "full_miss": 795
+    },
+    {
+      "references": 100000,
+      "two_miss": 1777,
+      "full_miss": 856
+    },
+    {
+      "references": 110000,
+      "two_miss": 1919,
+      "full_miss": 903
+    },
+    {
+      "references": 120000,
+      "two_miss": 2069,
+      "full_miss": 963
+    },
+    {
+      "references": 130000,
+      "two_miss": 2186,
+      "full_miss": 1032
+    },
+    {
+      "references": 140000,
+      "two_miss": 2323,
+      "full_miss": 1086
+    },
+    {
+      "references": 150000,
+      "two_miss": 2469,
+      "full_miss": 1145
+    },
+    {
+      "references": 160000,
+      "two_miss": 2615,
+      "full_miss": 1197
+    },
+    {
+      "references": 170000,
+      "two_miss": 2751,
+      "full_miss": 1253
+    },
+    {
+      "references": 180000,
+      "two_miss": 2892,
+      "full_miss": 1317
+    },
+    {
+      "references": 190000,
+      "two_miss": 3025,
+      "full_miss": 1379
+    },
+    {
+      "references": 200000,
+      "two_miss": 3181,
+      "full_miss": 1435
+    },
+    {
+      "references": 210000,
+      "two_miss": 3335,
+      "full_miss": 1493
+    },
+    {
+      "references": 220000,
+      "two_miss": 3429,
+      "full_miss": 1547
+    },
+    {
+      "references": 230000,
+      "two_miss": 3555,
+      "full_miss": 1608
+    },
+    {
+      "references": 240000,
+      "two_miss": 3679,
+      "full_miss": 1664
+    },
+    {
+      "references": 250000,
+      "two_miss": 3790,
+      "full_miss": 1713
+    },
+    {
+      "references": 260000,
+      "two_miss": 3902,
+      "full_miss": 1777
+    },
+    {
+      "references": 270000,
+      "two_miss": 4046,
+      "full_miss": 1838
+    },
+    {
+      "references": 280000,
+      "two_miss": 4169,
+      "full_miss": 1896
+    },
+    {
+      "references": 290000,
+      "two_miss": 4366,
+      "full_miss": 1949
+    },
+    {
+      "references": 300000,
+      "two_miss": 4575,
+      "full_miss": 2002
+    },
+    {
+      "references": 310000,
+      "two_miss": 4748,
+      "full_miss": 2057
+    },
+    {
+      "references": 320000,
+      "two_miss": 4888,
+      "full_miss": 2113
+    },
+    {
+      "references": 330000,
+      "two_miss": 5063,
+      "full_miss": 2177
+    },
+    {
+      "references": 340000,
+      "two_miss": 5208,
+      "full_miss": 2234
+    },
+    {
+      "references": 350000,
+      "two_miss": 5351,
+      "full_miss": 2297
+    },
+    {
+      "references": 360000,
+      "two_miss": 5487,
+      "full_miss": 2353
+    },
+    {
+      "references": 370000,
+      "two_miss": 5591,
+      "full_miss": 2416
+    },
+    {
+      "references": 380000,
+      "two_miss": 5775,
+      "full_miss": 2473
+    },
+    {
+      "references": 390000,
+      "two_miss": 5922,
+      "full_miss": 2531
+    },
+    {
+      "references": 400000,
+      "two_miss": 6049,
+      "full_miss": 2584
+    },
+    {
+      "references": 410000,
+      "two_miss": 6145,
+      "full_miss": 2638
+    },
+    {
+      "references": 420000,
+      "two_miss": 6322,
+      "full_miss": 2696
+    }
+  ],
+  "independently_checked_hit_flags": 852848,
+  "max_finite_global_reuse_distance": 947,
+  "max_finite_per_set_reuse_distance": 4
+}

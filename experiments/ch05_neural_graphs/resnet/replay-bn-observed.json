@@ -1,0 +1,81 @@
+{
+  "torch": "2.5.1+cpu",
+  "torchvision": "0.20.1+cpu",
+  "asset_sha256": {
+    "dog.jpg": "f3f87bb8ab3c26c7ecfd3ac60421d7f32b0503d1d6c5baf8bac42ed93d86351a",
+    "resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "tracked_layer": "layer1.0.bn1",
+  "channel": 0,
+  "dtype": "float32",
+  "training_images": 1,
+  "optimizer_steps": 0,
+  "target": 258,
+  "ordinary": {
+    "momentum": 0.1,
+    "before": {
+      "count": 0,
+      "running_mean": -0.43319007754325867,
+      "running_variance": 0.4350549876689911
+    },
+    "after_forward": {
+      "count": 1,
+      "running_mean": -0.430306613445282,
+      "running_variance": 0.42437177896499634
+    },
+    "train_score": 0.03294210135936737,
+    "loss": 7.221167087554932,
+    "after_backward": {
+      "count": 1,
+      "running_mean": -0.430306613445282,
+      "running_variance": 0.42437177896499634
+    },
+    "calls": [
+      {
+        "count": 3136,
+        "mean": -0.40435546423337393,
+        "unbiased_variance": 0.32822323209633303
+      }
+    ],
+    "channel_zero_gamma_gradient": 0.04373527318239212,
+    "eval_score": 15.419687271118164,
+    "eval_probability": 0.8681029081344604
+  },
+  "reentrant_layer1": {
+    "momentum": 0.1,
+    "before": {
+      "count": 0,
+      "running_mean": -0.43319007754325867,
+      "running_variance": 0.4350549876689911
+    },
+    "after_forward": {
+      "count": 1,
+      "running_mean": -0.430306613445282,
+      "running_variance": 0.42437177896499634
+    },
+    "train_score": 0.03294210135936737,
+    "loss": 7.221167087554932,
+    "after_backward": {
+      "count": 2,
+      "running_mean": -0.42771148681640625,
+      "running_variance": 0.4147568941116333
+    },
+    "calls": [
+      {
+        "count": 3136,
+        "mean": -0.40435546423337393,
+        "unbiased_variance": 0.32822323209633303
+      },
+      {
+        "count": 3136,
+        "mean": -0.40435546423337393,
+        "unbiased_variance": 0.32822323209633303
+      }
+    ],
+    "channel_zero_gamma_gradient": 0.04373527318239212,
+    "eval_score": 15.250137329101562,
+    "eval_probability": 0.859920084476471
+  },
+  "max_abs_diff_gamma_gradient": 0.0,
+  "max_abs_diff_conv1_weight_gradient": 0.0
+}

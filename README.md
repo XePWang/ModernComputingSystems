@@ -4,6 +4,17 @@
 
 本仓库先行提供随书研究材料。部分原图的网络再发布条件尚待逐项核实，六版整书、对应的完整 LaTeX 书稿及正式标签暂未发布。公开材料单独编排，可独立使用。
 
+## 复算
+
+[实验说明与输入出处](experiments/README.md) · [自备数据清单](experiments/INPUTS.md)
+
+在仓库根目录运行以下命令。默认的 25 项只使用 Python 标准库，不下载数据。另有 47 项需要选装依赖或准备指定输入。各项的验证方式和已知差异详见实验说明。
+
+```sh
+python -B -X utf8 experiments/replay.py --list
+python -B -X utf8 experiments/replay.py --jobs 2
+```
+
 ## 书稿沿革
 
 | 作者版本 | 页数 | 内容变化 |

@@ -1,0 +1,5 @@
+**/inputs/
+shared/datasets/
+**/__pycache__/
+*.py[cod]
+ch19_portability/platforms/data/

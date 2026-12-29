@@ -1,0 +1,426 @@
+{
+  "ch00_overview/model_checks/octopus_capacity.py": {
+    "args": [
+      "data:shared/datasets/octopus"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "octopus"
+  },
+  "ch01_measurement/spec_cpu/spec_rate_audit.py": {
+    "args": [
+      "data:ch01_measurement/spec_cpu/inputs/spec.csv"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "spec"
+  },
+  "ch01_measurement/top500/top500_pairs.py": {
+    "args": [
+      "data:ch01_measurement/top500/inputs/top.html",
+      "data:ch01_measurement/top500/inputs/cg.html"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "top500"
+  },
+  "ch01_measurement/virtual_machines/check_vm_times.py": {
+    "args": [
+      "data:ch01_measurement/virtual_machines/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "vm-times.json",
+    "environment": "scientific",
+    "inputs": "warmup"
+  },
+  "ch01_measurement/virtual_machines/decompose.py": {
+    "args": [
+      "data:ch01_measurement/virtual_machines/inputs/warmup.json.bz2"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "warmup"
+  },
+  "ch02_numerics/gmres/check_cavity_gmres.py": {
+    "args": [
+      "data:ch02_numerics/gmres/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "cavity-gmres.json",
+    "environment": "scientific",
+    "environment_fields": [
+      "numpy",
+      "scipy"
+    ],
+    "inputs": "cavity"
+  },
+  "ch02_numerics/longley/longley_expert_driver.py": {
+    "args": [
+      "data:ch02_numerics/longley/inputs/nist-longley.dat"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "longley"
+  },
+  "ch02_numerics/longley/longley_fit.py": {
+    "args": [
+      "data:ch02_numerics/longley/inputs/nist-longley.dat"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "longley"
+  },
+  "ch03_processors/processor/cbp_trace.py": {
+    "args": [
+      "data:shared/datasets/cbp/sample_int_trace.gz"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "cbp"
+  },
+  "ch03_processors/processor/ch03_counter.py": {
+    "args": [
+      "data:shared/datasets/cbp/sample_int_trace.gz"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "cbp"
+  },
+  "ch03_processors/processor/counter_law.py": {
+    "args": [
+      "data:shared/datasets/cbp/sample_int_trace.gz"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "cbp"
+  },
+  "ch03_processors/processor/tage_folded_trace.py": {
+    "args": [
+      "data:shared/datasets/cbp/sample_int_trace.gz",
+      "--output",
+      "$"
+    ],
+    "reference": "tage-folded.json",
+    "environment": "python",
+    "inputs": "cbp"
+  },
+  "ch04_memory/memory/cache_reference_trace.py": {
+    "args": [
+      "data:shared/datasets/cbp/sample_int_trace.gz",
+      "--output",
+      "$"
+    ],
+    "reference": "cache-reference.json",
+    "environment": "python",
+    "inputs": "cbp"
+  },
+  "ch04_memory/memory/check_placement.py": {
+    "args": [
+      "data:ch04_memory/memory/inputs/bcsstk14.mtx.gz"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "roof"
+  },
+  "ch04_memory/memory/cxl-overlap-audit.py": {
+    "args": [
+      "data:shared/datasets/octopus/oct.csv"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "octopus"
+  },
+  "ch04_memory/memory/memory-evidence.py": {
+    "args": [
+      "data:shared/datasets/octopus/oct.csv"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "octopus"
+  },
+  "ch04_memory/memory/stack_profile.py": {
+    "args": [
+      "data:shared/datasets/cbp/sample_int_trace.gz"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "cbp"
+  },
+  "ch05_neural_graphs/resnet/check_block.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "block-observed.json",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_burgers.py": {
+    "args": [
+      "--json",
+      "$"
+    ],
+    "reference": "burgers-observed.json",
+    "environment": "scientific",
+    "environment_fields": [
+      "numpy",
+      "scipy",
+      "skfem"
+    ]
+  },
+  "ch05_neural_graphs/resnet/check_ch05_bridge.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_classifier.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_conv_adjoint.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_memory_format.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_norm.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "norm-observed.json",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_occlusion.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs",
+      "--json",
+      "$"
+    ],
+    "reference": "occlusion-observed.json",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_replay_bn.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "replay-bn-observed.json",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_saved_storage.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/check_spatial_score.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs",
+      "--observations",
+      "$"
+    ],
+    "reference": "spatial-score-observed.json",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/margin_path.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/trace_residual_groups.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch05_neural_graphs/resnet/two_seeds.py": {
+    "args": [
+      "data:ch05_neural_graphs/resnet/inputs"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "resnet"
+  },
+  "ch06_sequence_models/sequence/check_attention_vjp.py": {
+    "args": [
+      "data:shared/datasets/smollm",
+      "--output",
+      "$"
+    ],
+    "reference": "attention-vjp.json",
+    "environment": "scientific",
+    "inputs": "smol"
+  },
+  "ch06_sequence_models/sequence/check_prefix.py": {
+    "args": [
+      "data:shared/datasets/smollm",
+      "$"
+    ],
+    "reference": "prefix.json",
+    "environment": "scientific",
+    "inputs": "smol"
+  },
+  "ch06_sequence_models/sequence/check_prefix_native.py": {
+    "args": [
+      "data:shared/datasets/smollm"
+    ],
+    "reference": "",
+    "environment": "scientific",
+    "inputs": "smol"
+  },
+  "ch06_sequence_models/sequence/check_pretrained.py": {
+    "args": [
+      "data:shared/datasets/smollm",
+      "--architecture",
+      "$",
+      "--generation",
+      "$/pretrained-generation.json"
+    ],
+    "reference": "pretrained-trace.json",
+    "environment": "scientific",
+    "inputs": "smol"
+  },
+  "ch06_sequence_models/sequence/trace_merges.py": {
+    "args": [
+      "data:shared/datasets/smollm/smol-tokenizer.json"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "tokenizer"
+  },
+  "ch08_accelerators/model_checks/hybrid_rows.py": {
+    "args": [
+      "data:ch04_memory/memory/inputs/bcsstk14.mtx.gz"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "roof"
+  },
+  "ch09_energy/energy/zeus_frontier.py": {
+    "args": [
+      "data:shared/datasets/zeus"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "zeus"
+  },
+  "ch09_energy/model_checks/deadline_by_seed.py": {
+    "args": [
+      "data:shared/datasets/zeus"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "zeus"
+  },
+  "ch14_storage/io500/io500_score.py": {
+    "args": [
+      "data:ch14_storage/io500/inputs/result_summary.txt"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "io500"
+  },
+  "ch14_storage/model_checks/ior_rank_change.py": {
+    "args": [
+      "data:ch14_storage/io500/inputs"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "ranks"
+  },
+  "ch14_storage/storage/aurora_wearout.py": {
+    "args": [
+      "--folder",
+      "data:ch14_storage/io500/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "aurora-wearout.json",
+    "environment": "python",
+    "inputs": "ior"
+  },
+  "ch14_storage/storage/check_aurora_fields.py": {
+    "args": [
+      "--inputs",
+      "data:ch14_storage/io500/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "aurora-fields.json",
+    "environment": "python",
+    "inputs": "aurora"
+  },
+  "ch18_serving/mooncake/mooncake_trace.py": {
+    "args": [
+      "--input-dir",
+      "data:ch18_serving/mooncake/inputs"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "mooncake"
+  },
+  "ch18_serving/serving/windows.py": {
+    "args": [
+      "data:shared/datasets/azure"
+    ],
+    "reference": "windows.json",
+    "environment": "python",
+    "inputs": "azure"
+  },
+  "ch19_portability/platforms/check_board.py": {
+    "args": [
+      "--local",
+      "data:ch19_portability/platforms/data/NUCLEO_L4R5ZI",
+      "--board",
+      "NUCLEO_L4R5ZI"
+    ],
+    "reference": "",
+    "environment": "python",
+    "inputs": "tiny"
+  },
+  "ch20_scientific_workflows/scientific_models/check_phase_hull.py": {
+    "args": [
+      "--tables",
+      "data:ch20_scientific_workflows/scientific_models/inputs",
+      "--output",
+      "$"
+    ],
+    "reference": "cu-zn-hull.json",
+    "environment": "python",
+    "inputs": "materials"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "weights_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "sentence_ids": [
+    1348,
+    314,
+    253,
+    1028,
+    6330,
+    30
+  ],
+  "layer_query_head_position_output_coordinate": [
+    0,
+    0,
+    5,
+    0
+  ],
+  "model_FP32_head_output_before_wo": -0.0047762589529156685,
+  "local_FP64_output_from_real_FP32_qkv": -0.004776260426098599,
+  "sqrt_head_dim": 8.0,
+  "scores": [
+    3.6738264767728532,
+    3.096233902732643,
+    3.9040811940713778,
+    3.8108678721385782,
+    4.340230898464927,
+    1.151084998629778
+  ],
+  "probabilities": [
+    0.16681939482170363,
+    0.09362703572895324,
+    0.2100123789525313,
+    0.19132109734354374,
+    0.3248346165857901,
+    0.013385476567478087
+  ],
+  "values_coordinate_zero": [
+    0.01417413167655468,
+    0.005774852819740772,
+    -0.011953749693930149,
+    -0.011546819470822811,
+    -0.012766648083925247,
+    0.08854163438081741
+  ],
+  "dO0_ds": [
+    0.0031612929421986117,
+    0.0009878694568484347,
+    -0.0015073615960435657,
+    -0.0012953507860658914,
+    -0.0025955545112019483,
+    0.0012491044942643595
+  ],
+  "dO0_dq0": -0.0014936628085010736,
+  "dO0_dk40": 1.4250257539947793e-05,
+  "dO0_dv_coordinate_zero": [
+    0.16681939482170363,
+    0.09362703572895324,
+    0.2100123789525313,
+    0.19132109734354374,
+    0.3248346165857901,
+    0.013385476567478087
+  ],
+  "dO0_ds_sum": 4.336808689942018e-19,
+  "manual_vs_autograd_max_abs": {
+    "scores": 4.336808689942018e-19,
+    "query": 4.336808689942018e-19,
+    "keys": 2.168404344971009e-19,
+    "value_coordinate": 0.0
+  },
+  "central_finite_difference": {
+    "s4": {
+      "autograd": -0.0025955545112019483,
+      "centered_estimates": {
+        "0.0001": -0.002595554509828013,
+        "1e-05": -0.002595554511033646,
+        "1e-06": -0.002595554512638265
+      }
+    },
+    "q0": {
+      "autograd": -0.0014936628085010736,
+      "centered_estimates": {
+        "0.0001": -0.0014936628084296494,
+        "1e-05": -0.001493662808412302,
+        "1e-06": -0.0014936628084556702
+      }
+    },
+    "k40": {
+      "autograd": 1.4250257539947793e-05,
+      "centered_estimates": {
+        "0.0001": 1.4250257545159184e-05,
+        "1e-05": 1.4250257614548121e-05,
+        "1e-06": 1.4250257224235341e-05
+      }
+    }
+  },
+  "cache_steps": [
+    {
+      "position": 0,
+      "source_id": 1348,
+      "cache_length": 1,
+      "cache_fp32_active_tensor_bytes": 46080,
+      "full_argmax": 314,
+      "cache_argmax": 314,
+      "logits_max_abs_difference": 0.00024890899658203125,
+      "relative_l2": 4.329712282924447e-06
+    },
+    {
+      "position": 1,
+      "source_id": 314,
+      "cache_length": 2,
+      "cache_fp32_active_tensor_bytes": 92160,
+      "full_argmax": 260,
+      "cache_argmax": 260,
+      "logits_max_abs_difference": 2.86102294921875e-05,
+      "relative_l2": 6.266184300329769e-07
+    },
+    {
+      "position": 2,
+      "source_id": 253,
+      "cache_length": 3,
+      "cache_fp32_active_tensor_bytes": 138240,
+      "full_argmax": 1035,
+      "cache_argmax": 1035,
+      "logits_max_abs_difference": 2.384185791015625e-05,
+      "relative_l2": 7.833664881218283e-07
+    },
+    {
+      "position": 3,
+      "source_id": 1028,
+      "cache_length": 4,
+      "cache_fp32_active_tensor_bytes": 184320,
+      "full_argmax": 282,
+      "cache_argmax": 282,
+      "logits_max_abs_difference": 3.147125244140625e-05,
+      "relative_l2": 3.9535188989248127e-07
+    },
+    {
+      "position": 4,
+      "source_id": 6330,
+      "cache_length": 5,
+      "cache_fp32_active_tensor_bytes": 230400,
+      "full_argmax": 30,
+      "cache_argmax": 30,
+      "logits_max_abs_difference": 4.1961669921875e-05,
+      "relative_l2": 9.535041272101807e-07
+    },
+    {
+      "position": 5,
+      "source_id": 30,
+      "cache_length": 6,
+      "cache_fp32_active_tensor_bytes": 276480,
+      "full_argmax": 198,
+      "cache_argmax": 198,
+      "logits_max_abs_difference": 3.814697265625e-05,
+      "relative_l2": 2.991633209603606e-06
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "resume_stoch": [
+    {
+      "physical_step": 701,
+      "variable": "U",
+      "unequal": 262144
+    },
+    {
+      "physical_step": 701,
+      "variable": "V",
+      "unequal": 0
+    },
+    {
+      "physical_step": 702,
+      "variable": "U",
+      "unequal": 262144
+    },
+    {
+      "physical_step": 702,
+      "variable": "V",
+      "unequal": 224548
+    }
+  ],
+  "resume_quiet": [
+    {
+      "physical_step": 701,
+      "variable": "U",
+      "unequal": 0
+    },
+    {
+      "physical_step": 701,
+      "variable": "V",
+      "unequal": 0
+    },
+    {
+      "physical_step": 702,
+      "variable": "U",
+      "unequal": 0
+    },
+    {
+      "physical_step": 702,
+      "variable": "V",
+      "unequal": 0
+    }
+  ]
+}

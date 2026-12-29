@@ -1,0 +1,42 @@
+{
+  "positions": [
+    {
+      "content_score": -2.9598800960946474,
+      "rotary_score": 20.115624450480492,
+      "probability": 0.1545835609999024,
+      "explicit_value_coordinate_0": 0.04460125070416729
+    },
+    {
+      "content_score": -7.992092656005555,
+      "rotary_score": 10.431849835725695,
+      "probability": 0.028573975080070237,
+      "explicit_value_coordinate_0": 0.006001761292158778
+    },
+    {
+      "content_score": 1.447202825842719,
+      "rotary_score": 11.169784221780736,
+      "probability": 0.09183947953579466,
+      "explicit_value_coordinate_0": -0.001509884023504977
+    },
+    {
+      "content_score": 0.7595256366730934,
+      "rotary_score": 11.485877248336006,
+      "probability": 0.08800675870847663,
+      "explicit_value_coordinate_0": -0.02425370556110069
+    },
+    {
+      "content_score": -4.123082879162207,
+      "rotary_score": 20.26171082851669,
+      "probability": 0.13755857047689235,
+      "explicit_value_coordinate_0": 0.010616440644736103
+    },
+    {
+      "content_score": -1.3765947781051366,
+      "rotary_score": 28.754914108599667,
+      "probability": 0.49943765519886374,
+      "explicit_value_coordinate_0": 0.007467142119788604
+    }
+  ],
+  "softmax_scale": 0.11472138679292612,
+  "revision": "604d5664dddd88a0433dbae533b7fe9472482de0"
+}

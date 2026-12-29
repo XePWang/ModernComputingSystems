@@ -1,0 +1,88 @@
+{
+  "octopus": {
+    "shared/datasets/octopus/oct.csv": "9cb42dc1cb7d121f075e0db4a460d1f70ec57b8e95f74f188571dd9d3fda160d"
+  },
+  "spec": {
+    "ch01_measurement/spec_cpu/inputs/spec.csv": "cf1bab5884c4612cd50ac2366fcde32dc3b725638db22c01a177e1d3cd2026e9"
+  },
+  "top500": {
+    "ch01_measurement/top500/inputs/cg.html": "e60350a8a360fda80fcf904e0a6bcd79d3f9f1e017dd695a8e8f3378d9c9b84f",
+    "ch01_measurement/top500/inputs/top.html": "2fb47c1baa2780a975b737059cc4e0c7483f7e101d8789a67eaa723fed2d6aa6"
+  },
+  "warmup": {
+    "ch01_measurement/virtual_machines/inputs/warmup.json.bz2": "1650301f6700ec7f17327ec922bdf57dbfd3c52264edf6c54c8f5fd3f26b0186"
+  },
+  "cavity": {
+    "ch02_numerics/gmres/inputs/cavity05.mtx.gz": "7504ec05ad1405bfbd6789aa6ebcd9eb91601d969f4200ae5e4432519cf10f69",
+    "ch02_numerics/gmres/inputs/cavity05_rhs1.mtx.gz": "d8e66114a4ae0d8cbfb047d7375871227725aaa54e94898ccbfd45771d317f05"
+  },
+  "longley": {
+    "ch02_numerics/longley/inputs/nist-longley.dat": "fc4b0c824f8f0b834eb8e7d1c4c7e0b3cebdd7987bcb085e8f5e1007582480ea"
+  },
+  "cbp": {
+    "shared/datasets/cbp/sample_int_trace.gz": "b0f1389085ff737b813b58e03950e45060df29e58cf1433b07f9556800edd810"
+  },
+  "roof": {
+    "ch04_memory/memory/inputs/bcsstk14.mtx.gz": "9ec9a34b7df5c84a819ded555a2ef2cb398127b593d24bcd88f5e407b1eaa1aa"
+  },
+  "resnet": {
+    "ch05_neural_graphs/resnet/inputs/dog.jpg": "f3f87bb8ab3c26c7ecfd3ac60421d7f32b0503d1d6c5baf8bac42ed93d86351a",
+    "ch05_neural_graphs/resnet/inputs/resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "smol": {
+    "shared/datasets/smollm/smol-config.json": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+    "shared/datasets/smollm/smol-tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "shared/datasets/smollm/smol.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+  },
+  "tokenizer": {
+    "shared/datasets/smollm/smol-tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+  },
+  "zeus": {
+    "shared/datasets/zeus/summary_train.csv": "076b35615349ee624403006e5ad67fd9ebda92af690c7750f8bb0c2ab92c0cf4",
+    "shared/datasets/zeus/summary_power_v100.csv": "f0b066dd1a451bd78f730e001ac3a7c411979bc7f0846f12c1a9fb604aa90628"
+  },
+  "io500": {
+    "ch14_storage/io500/inputs/result_summary.txt": "116d1fd88acbb3e610a58f88caf2efca5f189ee05e51f7b749054553b0621846"
+  },
+  "ranks": {
+    "ch14_storage/io500/inputs/ior-easy-write.csv": "2bbd4840f8096bed5d714574f88bfbaa7628b74511760819d516627c7d74f770",
+    "ch14_storage/io500/inputs/ior-hard-write.csv": "66c739ee544b033675eea4f738d3f499e2166c8d0b43cfd302e358d1c7fd76cd"
+  },
+  "ior": {
+    "ch14_storage/io500/inputs/ior-easy-write.csv": "2bbd4840f8096bed5d714574f88bfbaa7628b74511760819d516627c7d74f770",
+    "ch14_storage/io500/inputs/ior-easy-write.txt": "b6a6d649485187607c9341fd693e9da467fec6c5001e1d71d069aad7739de19a",
+    "ch14_storage/io500/inputs/ior-hard-write.csv": "66c739ee544b033675eea4f738d3f499e2166c8d0b43cfd302e358d1c7fd76cd",
+    "ch14_storage/io500/inputs/ior-hard-write.txt": "ed5185c7359e7c1b1d8c9681fb4182deba593f79ad418f75c21c27b7580fee86"
+  },
+  "aurora": {
+    "ch14_storage/io500/inputs/result_summary.txt": "116d1fd88acbb3e610a58f88caf2efca5f189ee05e51f7b749054553b0621846",
+    "ch14_storage/io500/inputs/ior-easy-write.txt": "b6a6d649485187607c9341fd693e9da467fec6c5001e1d71d069aad7739de19a",
+    "ch14_storage/io500/inputs/ior-easy-write.csv": "2bbd4840f8096bed5d714574f88bfbaa7628b74511760819d516627c7d74f770",
+    "ch14_storage/io500/inputs/ior-easy-read.txt": "d51a9143d546cdce6ea62ca9f98a6e758fac5aa502df7d26d209a547053d599b",
+    "ch14_storage/io500/inputs/ior-easy-read.csv": "773426f8815f0b8c67cfe11beb7e6b272338ff6fdab0d9e500fdc109fee2b2db",
+    "ch14_storage/io500/inputs/ior-hard-write.txt": "ed5185c7359e7c1b1d8c9681fb4182deba593f79ad418f75c21c27b7580fee86",
+    "ch14_storage/io500/inputs/ior-hard-write.csv": "66c739ee544b033675eea4f738d3f499e2166c8d0b43cfd302e358d1c7fd76cd",
+    "ch14_storage/io500/inputs/ior-hard-read.txt": "8f531b654a2c0f03e235091d9925038656abc1042b2efa32a0f0ace329f56741",
+    "ch14_storage/io500/inputs/ior-hard-read.csv": "6adfa56f9f3b6179a0787be2acc89562f3ff6aaea85c315184532e50e6604092"
+  },
+  "mooncake": {
+    "ch18_serving/mooncake/inputs/moon-FAST25-release_traces_conversation_trace.jsonl": "b8cbb061a85206d729d91cdc2981f43c9e0d99209dce588d3af5f7934408b9df",
+    "ch18_serving/mooncake/inputs/moon-FAST25-release_traces_synthetic_trace.jsonl": "bd070915a98fc0ed264d7cfef2ce746002eb3076a695ec31ba2674c0111ec131",
+    "ch18_serving/mooncake/inputs/moon-FAST25-release_traces_toolagent_trace.jsonl": "48a2db1a13d3bc05e6330140c64f604ba366df20d3c9e128b5c35a01c1fa5f71"
+  },
+  "azure": {
+    "shared/datasets/azure/conv.csv": "2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8",
+    "shared/datasets/azure/code.csv": "54e9a6d2a4bd06ba1e060304b900abbc74cbea53de96506e60fe5bb4f2277fb6"
+  },
+  "tiny": {
+    "ch19_portability/platforms/data/NUCLEO_L4R5ZI/accuracy.txt": "b8b9fa8fc35ca9f7d14ae3976ff105bb494d3500049c4beccdaefd87ebafb40e",
+    "ch19_portability/platforms/data/NUCLEO_L4R5ZI/energy.txt": "727d6e27b7d9e0c4f08604c39fef046030d177bb339a5247c6a1890b1ae6c108",
+    "ch19_portability/platforms/data/NUCLEO_L4R5ZI/performance.txt": "62bce7b04905d5f88f3837161daabcd2fc25760c9a95a582f9762ea64a910cc7",
+    "ch19_portability/platforms/data/NUCLEO_L4R5ZI/system.json": "5687a5be6829e7a097de9ce47059b1bdcbcdf1003707a0d5d65c3e55591a564b"
+  },
+  "materials": {
+    "ch20_scientific_workflows/scientific_models/inputs/stable.csv": "c37bffb9dd6c51d38d259a2d340ecf796194729f656d474828512390db1ff0c9",
+    "ch20_scientific_workflows/scientific_models/inputs/external.csv": "69e196a0b91acecad3e72bef1d2959e8897fb21ef526fa7891ce494ac7499e80",
+    "ch20_scientific_workflows/scientific_models/inputs/mp.csv": "ef49401c04c05227e1da5397bb0c3e91f71a9469dc192119f0aff42e73a2835f"
+  }
+}

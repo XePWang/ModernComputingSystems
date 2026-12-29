@@ -1,0 +1,56 @@
+{
+  "easy": {
+    "ranks": 62400,
+    "xfer_bytes": 16777216,
+    "pairs_min_max": [
+      6238,
+      6810
+    ],
+    "slowest_rank_additional_bytes": 9596567552,
+    "total_bytes": 7129377275904000,
+    "shortest_transfer": {
+      "access": "write",
+      "rank": "465",
+      "runtime-with-openclose": "3.2084122992e+02",
+      "runtime": "3.0005889702e+02",
+      "throughput-withopenclose": "3.5610398636e+08",
+      "throughput": "3.8076804952e+08"
+    },
+    "longest_transfer": {
+      "access": "write",
+      "rank": "60587",
+      "runtime-with-openclose": "3.2084113693e+02",
+      "runtime": "3.2001011586e+02",
+      "throughput-withopenclose": "3.5610408956e+08",
+      "throughput": "3.5702884158e+08"
+    },
+    "median_transfer_s": 318.675655485
+  },
+  "hard": {
+    "ranks": 62400,
+    "xfer_bytes": 47008,
+    "pairs_min_max": [
+      456410,
+      487540
+    ],
+    "slowest_rank_additional_bytes": 1463359040,
+    "total_bytes": 1430100691968000,
+    "shortest_transfer": {
+      "access": "write",
+      "rank": "39673",
+      "runtime-with-openclose": "3.1581445289e+02",
+      "runtime": "3.0000665998e+02",
+      "throughput-withopenclose": "7.2568814095e+07",
+      "throughput": "7.6392571822e+07"
+    },
+    "longest_transfer": {
+      "access": "write",
+      "rank": "5155",
+      "runtime-with-openclose": "3.1581445599e+02",
+      "runtime": "3.1497001696e+02",
+      "throughput-withopenclose": "7.2568813383e+07",
+      "throughput": "7.2763371388e+07"
+    },
+    "median_transfer_s": 312.457460045
+  }
+}

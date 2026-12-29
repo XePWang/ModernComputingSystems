@@ -1,0 +1,380 @@
+{
+  "files": {
+    ".metadata": 1695,
+    "__0_0.distcp": 515320,
+    "__1_0.distcp": 515320,
+    "__2_0.distcp": 515320,
+    "__3_0.distcp": 515320
+  },
+  "totals": {
+    "logical_tensor_bytes": 2052000,
+    "requested_container_bytes": 3091920,
+    "file_api_data_bytes_returned": 3124830
+  },
+  "torch": "2.5.1+cpu",
+  "readers": [
+    {
+      "rank": 0,
+      "rows": [
+        0,
+        334
+      ],
+      "hashes": {
+        "fc.weight": "b9682ee03e0470717a42ffca3f26f7490030b17ee8e309fc995d5b3dc4b764e3",
+        "fc.bias": "7d22ea7ee4152c5917f9cb67fbd7c249938d50598ac7072083177ca1bf0e85d0"
+      },
+      "items": [
+        {
+          "tensor": "fc.bias",
+          "source_chunk": [
+            0
+          ],
+          "source_offset": [
+            0
+          ],
+          "destination_chunk": [
+            0
+          ],
+          "destination_offset": [
+            0
+          ],
+          "extents": [
+            250
+          ],
+          "file": "__0_0.distcp",
+          "file_offset": 513180,
+          "container_bytes": 2140
+        },
+        {
+          "tensor": "fc.bias",
+          "source_chunk": [
+            250
+          ],
+          "source_offset": [
+            0
+          ],
+          "destination_chunk": [
+            0
+          ],
+          "destination_offset": [
+            250
+          ],
+          "extents": [
+            84
+          ],
+          "file": "__1_0.distcp",
+          "file_offset": 513180,
+          "container_bytes": 2140
+        },
+        {
+          "tensor": "fc.weight",
+          "source_chunk": [
+            0,
+            0
+          ],
+          "source_offset": [
+            0,
+            0
+          ],
+          "destination_chunk": [
+            0,
+            0
+          ],
+          "destination_offset": [
+            0,
+            0
+          ],
+          "extents": [
+            250,
+            512
+          ],
+          "file": "__0_0.distcp",
+          "file_offset": 0,
+          "container_bytes": 513180
+        },
+        {
+          "tensor": "fc.weight",
+          "source_chunk": [
+            250,
+            0
+          ],
+          "source_offset": [
+            0,
+            0
+          ],
+          "destination_chunk": [
+            0,
+            0
+          ],
+          "destination_offset": [
+            250,
+            0
+          ],
+          "extents": [
+            84,
+            512
+          ],
+          "file": "__1_0.distcp",
+          "file_offset": 0,
+          "container_bytes": 513180
+        }
+      ],
+      "stream_reads": {
+        ".metadata": {
+          "returned": 1695,
+          "calls": 1
+        },
+        "__0_0.distcp": {
+          "returned": 520805,
+          "calls": 34
+        },
+        "__1_0.distcp": {
+          "returned": 520805,
+          "calls": 34
+        }
+      }
+    },
+    {
+      "rank": 1,
+      "rows": [
+        334,
+        667
+      ],
+      "hashes": {
+        "fc.weight": "7a85fdbb94f8c47a8d904b4dafed45433ac33c594e4cf0151cdf657397812ad6",
+        "fc.bias": "2d373a0ee5fdb2266a2b96dd89c39885394ce2f23f54164280179d6a56a4e16c"
+      },
+      "items": [
+        {
+          "tensor": "fc.bias",
+          "source_chunk": [
+            250
+          ],
+          "source_offset": [
+            84
+          ],
+          "destination_chunk": [
+            334
+          ],
+          "destination_offset": [
+            0
+          ],
+          "extents": [
+            166
+          ],
+          "file": "__1_0.distcp",
+          "file_offset": 513180,
+          "container_bytes": 2140
+        },
+        {
+          "tensor": "fc.bias",
+          "source_chunk": [
+            500
+          ],
+          "source_offset": [
+            0
+          ],
+          "destination_chunk": [
+            334
+          ],
+          "destination_offset": [
+            166
+          ],
+          "extents": [
+            167
+          ],
+          "file": "__2_0.distcp",
+          "file_offset": 513180,
+          "container_bytes": 2140
+        },
+        {
+          "tensor": "fc.weight",
+          "source_chunk": [
+            250,
+            0
+          ],
+          "source_offset": [
+            84,
+            0
+          ],
+          "destination_chunk": [
+            334,
+            0
+          ],
+          "destination_offset": [
+            0,
+            0
+          ],
+          "extents": [
+            166,
+            512
+          ],
+          "file": "__1_0.distcp",
+          "file_offset": 0,
+          "container_bytes": 513180
+        },
+        {
+          "tensor": "fc.weight",
+          "source_chunk": [
+            500,
+            0
+          ],
+          "source_offset": [
+            0,
+            0
+          ],
+          "destination_chunk": [
+            334,
+            0
+          ],
+          "destination_offset": [
+            166,
+            0
+          ],
+          "extents": [
+            167,
+            512
+          ],
+          "file": "__2_0.distcp",
+          "file_offset": 0,
+          "container_bytes": 513180
+        }
+      ],
+      "stream_reads": {
+        ".metadata": {
+          "returned": 1695,
+          "calls": 1
+        },
+        "__1_0.distcp": {
+          "returned": 520805,
+          "calls": 34
+        },
+        "__2_0.distcp": {
+          "returned": 520805,
+          "calls": 34
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "rows": [
+        667,
+        1000
+      ],
+      "hashes": {
+        "fc.weight": "ec2a9f08535719c2b822a6a184ab6321038444e057e3f827059719579629f1db",
+        "fc.bias": "397862314c3e9b72e77058821e1ee3285992002bb26571053fcc52cbb0e98c37"
+      },
+      "items": [
+        {
+          "tensor": "fc.bias",
+          "source_chunk": [
+            500
+          ],
+          "source_offset": [
+            167
+          ],
+          "destination_chunk": [
+            667
+          ],
+          "destination_offset": [
+            0
+          ],
+          "extents": [
+            83
+          ],
+          "file": "__2_0.distcp",
+          "file_offset": 513180,
+          "container_bytes": 2140
+        },
+        {
+          "tensor": "fc.bias",
+          "source_chunk": [
+            750
+          ],
+          "source_offset": [
+            0
+          ],
+          "destination_chunk": [
+            667
+          ],
+          "destination_offset": [
+            83
+          ],
+          "extents": [
+            250
+          ],
+          "file": "__3_0.distcp",
+          "file_offset": 513180,
+          "container_bytes": 2140
+        },
+        {
+          "tensor": "fc.weight",
+          "source_chunk": [
+            500,
+            0
+          ],
+          "source_offset": [
+            167,
+            0
+          ],
+          "destination_chunk": [
+            667,
+            0
+          ],
+          "destination_offset": [
+            0,
+            0
+          ],
+          "extents": [
+            83,
+            512
+          ],
+          "file": "__2_0.distcp",
+          "file_offset": 0,
+          "container_bytes": 513180
+        },
+        {
+          "tensor": "fc.weight",
+          "source_chunk": [
+            750,
+            0
+          ],
+          "source_offset": [
+            0,
+            0
+          ],
+          "destination_chunk": [
+            667,
+            0
+          ],
+          "destination_offset": [
+            83,
+            0
+          ],
+          "extents": [
+            250,
+            512
+          ],
+          "file": "__3_0.distcp",
+          "file_offset": 0,
+          "container_bytes": 513180
+        }
+      ],
+      "stream_reads": {
+        ".metadata": {
+          "returned": 1695,
+          "calls": 1
+        },
+        "__2_0.distcp": {
+          "returned": 520805,
+          "calls": 34
+        },
+        "__3_0.distcp": {
+          "returned": 520805,
+          "calls": 34
+        }
+      }
+    }
+  ]
+}

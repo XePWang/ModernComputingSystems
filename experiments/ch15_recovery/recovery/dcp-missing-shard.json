@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "local_completed": false,
+      "failures": {
+        "0": "FileNotFoundError",
+        "1": "FileNotFoundError"
+      }
+    },
+    {
+      "local_completed": false,
+      "failures": {
+        "0": "FileNotFoundError",
+        "1": "FileNotFoundError"
+      }
+    },
+    {
+      "local_completed": true,
+      "failures": {
+        "0": "FileNotFoundError",
+        "1": "FileNotFoundError"
+      }
+    }
+  ]
+}

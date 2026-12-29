@@ -1,0 +1,594 @@
+{
+  "native_pmpi_first_timed": {
+    "4": [
+      [
+        {
+          "peer": 0,
+          "sendcount": 4143,
+          "sdispl": 0,
+          "recvcount": 4143,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 4039,
+          "sdispl": 4143,
+          "recvcount": 4243,
+          "rdispl": 4143
+        },
+        {
+          "peer": 2,
+          "sendcount": 4108,
+          "sdispl": 8182,
+          "recvcount": 4148,
+          "rdispl": 8386
+        },
+        {
+          "peer": 3,
+          "sendcount": 4094,
+          "sdispl": 12290,
+          "recvcount": 4134,
+          "rdispl": 12534
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 4243,
+          "sdispl": 0,
+          "recvcount": 4039,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 4047,
+          "sdispl": 4243,
+          "recvcount": 4047,
+          "rdispl": 4039
+        },
+        {
+          "peer": 2,
+          "sendcount": 4016,
+          "sdispl": 8290,
+          "recvcount": 4077,
+          "rdispl": 8086
+        },
+        {
+          "peer": 3,
+          "sendcount": 4078,
+          "sdispl": 12306,
+          "recvcount": 4048,
+          "rdispl": 12163
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 4148,
+          "sdispl": 0,
+          "recvcount": 4108,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 4077,
+          "sdispl": 4148,
+          "recvcount": 4016,
+          "rdispl": 4108
+        },
+        {
+          "peer": 2,
+          "sendcount": 4164,
+          "sdispl": 8225,
+          "recvcount": 4164,
+          "rdispl": 8124
+        },
+        {
+          "peer": 3,
+          "sendcount": 3995,
+          "sdispl": 12389,
+          "recvcount": 4082,
+          "rdispl": 12288
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 4134,
+          "sdispl": 0,
+          "recvcount": 4094,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 4048,
+          "sdispl": 4134,
+          "recvcount": 4078,
+          "rdispl": 4094
+        },
+        {
+          "peer": 2,
+          "sendcount": 4082,
+          "sdispl": 8182,
+          "recvcount": 3995,
+          "rdispl": 8172
+        },
+        {
+          "peer": 3,
+          "sendcount": 4120,
+          "sdispl": 12264,
+          "recvcount": 4120,
+          "rdispl": 12167
+        }
+      ]
+    ],
+    "8": [
+      [
+        {
+          "peer": 0,
+          "sendcount": 1029,
+          "sdispl": 0,
+          "recvcount": 1029,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1031,
+          "sdispl": 1029,
+          "recvcount": 1042,
+          "rdispl": 1029
+        },
+        {
+          "peer": 2,
+          "sendcount": 1051,
+          "sdispl": 2060,
+          "recvcount": 1053,
+          "rdispl": 2071
+        },
+        {
+          "peer": 3,
+          "sendcount": 1011,
+          "sdispl": 3111,
+          "recvcount": 1087,
+          "rdispl": 3124
+        },
+        {
+          "peer": 4,
+          "sendcount": 1080,
+          "sdispl": 4122,
+          "recvcount": 1012,
+          "rdispl": 4211
+        },
+        {
+          "peer": 5,
+          "sendcount": 972,
+          "sdispl": 5202,
+          "recvcount": 1027,
+          "rdispl": 5223
+        },
+        {
+          "peer": 6,
+          "sendcount": 1051,
+          "sdispl": 6174,
+          "recvcount": 974,
+          "rdispl": 6250
+        },
+        {
+          "peer": 7,
+          "sendcount": 967,
+          "sdispl": 7225,
+          "recvcount": 1059,
+          "rdispl": 7224
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 1042,
+          "sdispl": 0,
+          "recvcount": 1031,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1041,
+          "sdispl": 1042,
+          "recvcount": 1041,
+          "rdispl": 1031
+        },
+        {
+          "peer": 2,
+          "sendcount": 1018,
+          "sdispl": 2083,
+          "recvcount": 1080,
+          "rdispl": 2072
+        },
+        {
+          "peer": 3,
+          "sendcount": 959,
+          "sdispl": 3101,
+          "recvcount": 1023,
+          "rdispl": 3152
+        },
+        {
+          "peer": 4,
+          "sendcount": 1046,
+          "sdispl": 4060,
+          "recvcount": 1054,
+          "rdispl": 4175
+        },
+        {
+          "peer": 5,
+          "sendcount": 1010,
+          "sdispl": 5106,
+          "recvcount": 1055,
+          "rdispl": 5229
+        },
+        {
+          "peer": 6,
+          "sendcount": 1020,
+          "sdispl": 6116,
+          "recvcount": 1038,
+          "rdispl": 6284
+        },
+        {
+          "peer": 7,
+          "sendcount": 1056,
+          "sdispl": 7136,
+          "recvcount": 1063,
+          "rdispl": 7322
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 1053,
+          "sdispl": 0,
+          "recvcount": 1051,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1080,
+          "sdispl": 1053,
+          "recvcount": 1018,
+          "rdispl": 1051
+        },
+        {
+          "peer": 2,
+          "sendcount": 1009,
+          "sdispl": 2133,
+          "recvcount": 1009,
+          "rdispl": 2069
+        },
+        {
+          "peer": 3,
+          "sendcount": 1024,
+          "sdispl": 3142,
+          "recvcount": 1015,
+          "rdispl": 3078
+        },
+        {
+          "peer": 4,
+          "sendcount": 1035,
+          "sdispl": 4166,
+          "recvcount": 992,
+          "rdispl": 4093
+        },
+        {
+          "peer": 5,
+          "sendcount": 973,
+          "sdispl": 5201,
+          "recvcount": 1035,
+          "rdispl": 5085
+        },
+        {
+          "peer": 6,
+          "sendcount": 998,
+          "sdispl": 6174,
+          "recvcount": 1025,
+          "rdispl": 6120
+        },
+        {
+          "peer": 7,
+          "sendcount": 1020,
+          "sdispl": 7172,
+          "recvcount": 1065,
+          "rdispl": 7145
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 1087,
+          "sdispl": 0,
+          "recvcount": 1011,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1023,
+          "sdispl": 1087,
+          "recvcount": 959,
+          "rdispl": 1011
+        },
+        {
+          "peer": 2,
+          "sendcount": 1015,
+          "sdispl": 2110,
+          "recvcount": 1024,
+          "rdispl": 1970
+        },
+        {
+          "peer": 3,
+          "sendcount": 999,
+          "sdispl": 3125,
+          "recvcount": 999,
+          "rdispl": 2994
+        },
+        {
+          "peer": 4,
+          "sendcount": 1000,
+          "sdispl": 4124,
+          "recvcount": 1043,
+          "rdispl": 3993
+        },
+        {
+          "peer": 5,
+          "sendcount": 1008,
+          "sdispl": 5124,
+          "recvcount": 1007,
+          "rdispl": 5036
+        },
+        {
+          "peer": 6,
+          "sendcount": 1084,
+          "sdispl": 6132,
+          "recvcount": 983,
+          "rdispl": 6043
+        },
+        {
+          "peer": 7,
+          "sendcount": 976,
+          "sdispl": 7216,
+          "recvcount": 975,
+          "rdispl": 7026
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 1012,
+          "sdispl": 0,
+          "recvcount": 1080,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1054,
+          "sdispl": 1012,
+          "recvcount": 1046,
+          "rdispl": 1080
+        },
+        {
+          "peer": 2,
+          "sendcount": 992,
+          "sdispl": 2066,
+          "recvcount": 1035,
+          "rdispl": 2126
+        },
+        {
+          "peer": 3,
+          "sendcount": 1043,
+          "sdispl": 3058,
+          "recvcount": 1000,
+          "rdispl": 3161
+        },
+        {
+          "peer": 4,
+          "sendcount": 1028,
+          "sdispl": 4101,
+          "recvcount": 1028,
+          "rdispl": 4161
+        },
+        {
+          "peer": 5,
+          "sendcount": 1035,
+          "sdispl": 5129,
+          "recvcount": 1067,
+          "rdispl": 5189
+        },
+        {
+          "peer": 6,
+          "sendcount": 1027,
+          "sdispl": 6164,
+          "recvcount": 1116,
+          "rdispl": 6256
+        },
+        {
+          "peer": 7,
+          "sendcount": 1001,
+          "sdispl": 7191,
+          "recvcount": 1029,
+          "rdispl": 7372
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 1027,
+          "sdispl": 0,
+          "recvcount": 972,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1055,
+          "sdispl": 1027,
+          "recvcount": 1010,
+          "rdispl": 972
+        },
+        {
+          "peer": 2,
+          "sendcount": 1035,
+          "sdispl": 2082,
+          "recvcount": 973,
+          "rdispl": 1982
+        },
+        {
+          "peer": 3,
+          "sendcount": 1007,
+          "sdispl": 3117,
+          "recvcount": 1008,
+          "rdispl": 2955
+        },
+        {
+          "peer": 4,
+          "sendcount": 1067,
+          "sdispl": 4124,
+          "recvcount": 1035,
+          "rdispl": 3963
+        },
+        {
+          "peer": 5,
+          "sendcount": 1034,
+          "sdispl": 5191,
+          "recvcount": 1034,
+          "rdispl": 4998
+        },
+        {
+          "peer": 6,
+          "sendcount": 988,
+          "sdispl": 6225,
+          "recvcount": 945,
+          "rdispl": 6032
+        },
+        {
+          "peer": 7,
+          "sendcount": 979,
+          "sdispl": 7213,
+          "recvcount": 992,
+          "rdispl": 6977
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 974,
+          "sdispl": 0,
+          "recvcount": 1051,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1038,
+          "sdispl": 974,
+          "recvcount": 1020,
+          "rdispl": 1051
+        },
+        {
+          "peer": 2,
+          "sendcount": 1025,
+          "sdispl": 2012,
+          "recvcount": 998,
+          "rdispl": 2071
+        },
+        {
+          "peer": 3,
+          "sendcount": 983,
+          "sdispl": 3037,
+          "recvcount": 1084,
+          "rdispl": 3069
+        },
+        {
+          "peer": 4,
+          "sendcount": 1116,
+          "sdispl": 4020,
+          "recvcount": 1027,
+          "rdispl": 4153
+        },
+        {
+          "peer": 5,
+          "sendcount": 945,
+          "sdispl": 5136,
+          "recvcount": 988,
+          "rdispl": 5180
+        },
+        {
+          "peer": 6,
+          "sendcount": 1079,
+          "sdispl": 6081,
+          "recvcount": 1079,
+          "rdispl": 6168
+        },
+        {
+          "peer": 7,
+          "sendcount": 1032,
+          "sdispl": 7160,
+          "recvcount": 1021,
+          "rdispl": 7247
+        }
+      ],
+      [
+        {
+          "peer": 0,
+          "sendcount": 1059,
+          "sdispl": 0,
+          "recvcount": 967,
+          "rdispl": 0
+        },
+        {
+          "peer": 1,
+          "sendcount": 1063,
+          "sdispl": 1059,
+          "recvcount": 1056,
+          "rdispl": 967
+        },
+        {
+          "peer": 2,
+          "sendcount": 1065,
+          "sdispl": 2122,
+          "recvcount": 1020,
+          "rdispl": 2023
+        },
+        {
+          "peer": 3,
+          "sendcount": 975,
+          "sdispl": 3187,
+          "recvcount": 976,
+          "rdispl": 3043
+        },
+        {
+          "peer": 4,
+          "sendcount": 1029,
+          "sdispl": 4162,
+          "recvcount": 1001,
+          "rdispl": 4019
+        },
+        {
+          "peer": 5,
+          "sendcount": 992,
+          "sdispl": 5191,
+          "recvcount": 979,
+          "rdispl": 5020
+        },
+        {
+          "peer": 6,
+          "sendcount": 1021,
+          "sdispl": 6183,
+          "recvcount": 1032,
+          "rdispl": 5999
+        },
+        {
+          "peer": 7,
+          "sendcount": 988,
+          "sdispl": 7204,
+          "recvcount": 988,
+          "rdispl": 7031
+        }
+      ]
+    ]
+  },
+  "num_keys": 65536,
+  "bytes_per_key": 4
+}

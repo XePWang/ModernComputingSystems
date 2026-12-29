@@ -1,0 +1,64 @@
+{
+  "fp16": {
+    "min_subnormal": 5.960464477539063e-08,
+    "min_normal": 6.103515625e-05,
+    "max_finite": 65504.0,
+    "spacing_above_one": 0.0009765625
+  },
+  "bf16": {
+    "min_subnormal": 9.183549615799121e-41,
+    "min_normal": 1.1754943508222875e-38,
+    "max_finite": 3.3895313892515355e+38,
+    "spacing_above_one": 0.0078125
+  },
+  "e4m3fn": {
+    "min_subnormal": 0.001953125,
+    "min_normal": 0.015625,
+    "max_finite": 448.0,
+    "spacing_above_one": 0.125
+  },
+  "e5m2": {
+    "min_subnormal": 1.52587890625e-05,
+    "min_normal": 6.103515625e-05,
+    "max_finite": 57344.0,
+    "spacing_above_one": 0.25
+  },
+  "mx_fp4": {
+    "positive_and_zero_levels": [
+      0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0
+    ],
+    "payload_b": 128,
+    "shared_exponent_b": 8,
+    "effective_bits_per_scalar": 4.25
+  },
+  "ZeRO_per_rank_decimal_GB": {
+    "parameters": 7500000000,
+    "data_parallel": 64,
+    "baseline": 120.0,
+    "stage1": 31.40625,
+    "stage2": 16.640625,
+    "stage3": 1.875
+  },
+  "LoRA_query_value_175B": {
+    "1": 4718592,
+    "8": 37748736
+  },
+  "chinchilla_published_sizes": {
+    "gopher_tokens_per_parameter": 1.0714285714285714,
+    "chinchilla_tokens_per_parameter": 20.0,
+    "tokens_ratio": 4.666666666666667,
+    "parameter_ratio": 4.0
+  },
+  "spec_expected_outputs_table1": {
+    "alpha": 0.8,
+    "gamma": 2,
+    "expected_committed": 2.4400000000000004
+  }
+}

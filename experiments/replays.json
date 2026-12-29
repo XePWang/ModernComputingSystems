@@ -1,0 +1,136 @@
+{
+  "ch01_measurement/benchmark_calculations/ch01_revision.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch02_numerics/conjugate_gradient/cg_exact.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch02_numerics/discretization/ch02_revision.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch04_memory/memory/store_buffering.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch05_neural_graphs/resnet/check_ad_traces.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch05_neural_graphs/resnet/plot_margin_path.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch05_neural_graphs/resnet/resnet18_structure.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch06_sequence_models/sequence/check_cuts.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch07_training_generation/model_checks/prefix_bounds.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch07_training_generation/training/check_accounting.py": {
+    "args": [
+      "--output",
+      "$"
+    ],
+    "reference": "accounting.json",
+    "environment": "python"
+  },
+  "ch08_accelerators/model_checks/finn_semantics.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch10_compilers/model_checks/paired_sgemm.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch11_isolation/model_checks/joint_idle.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch12_runtimes/model_checks/window_lower_bound.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch13_networks/collectives/check_witness.py": {
+    "args": [],
+    "reference": "witness-check.json",
+    "environment": "python"
+  },
+  "ch13_networks/collectives/count_13.py": {
+    "args": [],
+    "reference": "mpich13.json",
+    "environment": "python"
+  },
+  "ch13_networks/model_checks/rank_cuts.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch13_networks/networks/check_nccl_trees.py": {
+    "args": [
+      "--output",
+      "$"
+    ],
+    "reference": "nccl-trees.json",
+    "environment": "python"
+  },
+  "ch15_recovery/model_checks/fti_blocks.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch15_recovery/model_checks/reshard_frontier.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch15_recovery/recovery/recovery_bridges.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch15_recovery/recovery/sqlite_wal.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "ch16_scheduling/scheduling/placement.py": {
+    "args": [
+      "--output",
+      "$"
+    ],
+    "reference": "placement.json",
+    "environment": "python"
+  },
+  "ch17_training/model_checks/expert_placement.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  },
+  "shared/common/theory_checks.py": {
+    "args": [],
+    "reference": "",
+    "environment": "python"
+  }
+}

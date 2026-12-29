@@ -1,0 +1,134 @@
+[
+  {
+    "n": 32,
+    "k": 1,
+    "previous": "19/200",
+    "U": "1/10",
+    "bottleneck": 332,
+    "required": 30,
+    "prior_capacity": 27,
+    "actual": 32,
+    "capacity": 32,
+    "extras": [
+      [
+        2,
+        1,
+        [
+          [
+            9,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      ],
+      [
+        6,
+        1,
+        [
+          [
+            4,
+            0
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      ]
+    ],
+    "switch_passes": {
+      "(0, 1)": 16,
+      "(1, 0)": 16
+    }
+  },
+  {
+    "n": 32,
+    "k": 3,
+    "previous": "11/40",
+    "U": "7/25",
+    "bottleneck": 332,
+    "required": 90,
+    "prior_capacity": 87,
+    "actual": 90,
+    "capacity": 92,
+    "extras": [],
+    "switch_passes": {
+      "(0, 0)": 12,
+      "(0, 1)": 48,
+      "(1, 1)": 12,
+      "(1, 0)": 48
+    }
+  },
+  {
+    "n": 32,
+    "k": 4,
+    "previous": "37/100",
+    "U": "3/8",
+    "bottleneck": 332,
+    "required": 120,
+    "prior_capacity": 119,
+    "actual": 120,
+    "capacity": 121,
+    "extras": [],
+    "switch_passes": {
+      "(0, 0)": 29,
+      "(0, 1)": 64,
+      "(1, 1)": 30,
+      "(1, 0)": 64
+    }
+  },
+  {
+    "n": 32,
+    "k": 83,
+    "previous": "1499/200",
+    "U": "15/2",
+    "bottleneck": 332,
+    "required": 2490,
+    "prior_capacity": 2483,
+    "actual": 2490,
+    "capacity": 2490,
+    "extras": [],
+    "switch_passes": {
+      "(0, 0)": 592,
+      "(0, 1)": 1328,
+      "(1, 1)": 592,
+      "(1, 0)": 1328
+    }
+  },
+  {
+    "n": 16,
+    "k": 1,
+    "previous": "3/40",
+    "U": "2/25",
+    "bottleneck": 182,
+    "required": 14,
+    "prior_capacity": 12,
+    "actual": 14,
+    "capacity": 14,
+    "extras": [],
+    "switch_passes": {
+      "(0, 1)": 8,
+      "(1, 0)": 8
+    }
+  },
+  {
+    "n": 16,
+    "k": 13,
+    "previous": "199/200",
+    "U": "1",
+    "bottleneck": 182,
+    "required": 182,
+    "prior_capacity": 178,
+    "actual": 182,
+    "capacity": 182,
+    "extras": [],
+    "switch_passes": {
+      "(0, 0)": 24,
+      "(0, 1)": 104,
+      "(1, 0)": 104
+    }
+  }
+]

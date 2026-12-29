@@ -1,0 +1,49 @@
+{
+  "torch": "2.5.1+cpu",
+  "torchvision": "0.20.1+cpu",
+  "pillow": "11.0.0",
+  "numerics": "CPU float32, eval, one intra-op and one inter-op thread",
+  "asset_sha256": {
+    "dog.jpg": "f3f87bb8ab3c26c7ecfd3ac60421d7f32b0503d1d6c5baf8bac42ed93d86351a",
+    "resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "block": "layer2.0",
+  "target_index": 258,
+  "target_category": "Samoyed",
+  "loss": 0.12259406596422195,
+  "input_nchw": [
+    1,
+    64,
+    56,
+    56
+  ],
+  "output_nchw": [
+    1,
+    128,
+    28,
+    28
+  ],
+  "positive_before_relu": 51965,
+  "exactly_zero_before_relu": 0,
+  "output_element_count": 100352,
+  "input_coordinates_with_opposing_signs": 24570,
+  "nonzero_shortcut_grad_on_even_row_even_col": 50176,
+  "nonzero_shortcut_grad_elsewhere": 0,
+  "coordinate_rule": "opposite nonzero signs; maximize min(abs(main),abs(shortcut)); first NCHW tie",
+  "input_coordinate_zero_based_nchw": [
+    0,
+    42,
+    14,
+    6
+  ],
+  "input_gradient_main": 0.0012511775130406022,
+  "input_gradient_shortcut": -0.0015234247548505664,
+  "input_gradient_sum": -0.0002722472418099642,
+  "input_gradient_standard": -0.0002722472418099642,
+  "max_absolute_errors": {
+    "standard_vs_explicit_block_output": 0.0,
+    "full_model_vs_reference_logits": 0.0,
+    "full_model_vs_explicit_logits": 0.0,
+    "standard_vs_sum_input_cotangents": 0.0
+  }
+}
